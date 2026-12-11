@@ -1,0 +1,601 @@
+Area_sqft,Bedrooms,Bathrooms,Age_years,Location,Parking,Furnished,Price_lakh
+1953,2,2,3,Chhatrapati Sambhajinagar,2,No,108.18
+2812,5,4,1,Mumbai,1,No,218.91
+2815,4,4,18,Thane,0,No,139.78
+2971,1,1,30,Chhatrapati Sambhajinagar,1,Yes,155.28
+2938,2,2,19,Chhatrapati Sambhajinagar,1,No,119.98
+884,1,2,17,Mumbai,0,Yes,61.45
+2313,4,4,5,Mumbai,1,No,177.89
+455,1,1,11,Nashik,1,Yes,23.24
+1437,1,1,30,Nagpur,1,Yes,23.08
+1785,4,4,25,Thane,2,Yes,108.1
+1720,3,3,14,Chhatrapati Sambhajinagar,0,No,77.63
+2670,3,4,30,Nashik,1,No,72.42
+1779,3,3,23,Nagpur,0,Yes,58.05
+2307,3,3,15,Pune,1,No,110.22
+1024,2,2,2,Pune,2,Yes,73.62
+1270,4,4,5,Pune,1,Yes,91.85
+2419,4,3,8,Nashik,1,Yes,101.01
+1159,2,1,15,Pune,1,Yes,58.5
+2932,4,4,5,Mumbai,1,No,215.18
+1688,1,1,15,Chhatrapati Sambhajinagar,1,No,88.86
+934,1,1,0,Mumbai,1,Yes,74.42
+587,1,1,20,Thane,1,No,15.0
+1737,2,3,26,Nagpur,0,No,43.42
+1175,2,2,4,Nagpur,2,No,47.52
+896,2,2,8,Pune,1,No,48.05
+1161,2,2,3,Pune,1,No,61.55
+1840,3,3,16,Chhatrapati Sambhajinagar,0,Yes,71.13
+2601,5,4,0,Mumbai,1,Yes,224.78
+1781,4,4,13,Nashik,1,No,75.6
+1655,4,4,11,Nashik,0,No,64.47
+981,2,2,20,Pune,0,Yes,46.64
+2183,4,4,21,Thane,2,Yes,129.51
+1519,3,3,2,Chhatrapati Sambhajinagar,0,Yes,70.91
+2228,5,4,1,Chhatrapati Sambhajinagar,2,No,101.1
+2273,5,4,20,Nagpur,1,No,90.13
+2329,4,4,21,Pune,2,Yes,113.59
+917,1,1,23,Thane,0,Yes,35.09
+2653,5,4,26,Pune,0,Yes,119.89
+1585,4,4,17,Chhatrapati Sambhajinagar,2,No,67.16
+2654,5,4,18,Mumbai,0,No,202.07
+986,2,1,27,Nashik,1,No,27.13
+2746,4,4,26,Nagpur,1,No,85.83
+2343,5,4,9,Mumbai,1,No,190.03
+755,4,4,26,Chhatrapati Sambhajinagar,1,No,33.35
+1393,3,2,18,Pune,0,Yes,64.3
+1208,2,2,19,Nashik,1,Yes,45.13
+2135,3,3,6,Chhatrapati Sambhajinagar,1,Yes,109.39
+1833,4,3,27,Mumbai,1,Yes,144.91
+2628,2,2,6,Chhatrapati Sambhajinagar,2,Yes,155.2
+1224,2,2,26,Pune,1,No,43.52
+897,2,2,16,Chhatrapati Sambhajinagar,1,Yes,43.95
+2515,4,4,25,Pune,0,No,105.61
+1519,4,4,29,Chhatrapati Sambhajinagar,2,Yes,71.95
+1439,3,3,8,Nashik,1,No,59.34
+2392,5,4,2,Mumbai,0,No,188.82
+901,3,3,5,Thane,0,Yes,71.43
+663,4,4,14,Chhatrapati Sambhajinagar,1,No,37.46
+991,1,1,30,Nashik,0,Yes,15.0
+1364,3,3,24,Mumbai,2,Yes,105.65
+2826,4,4,19,Nashik,0,No,89.47
+2987,2,2,20,Chhatrapati Sambhajinagar,2,No,108.17
+1401,3,4,0,Nagpur,1,No,73.08
+1803,3,3,23,Mumbai,1,No,125.13
+1174,1,1,22,Pune,2,No,33.22
+1396,3,3,20,Pune,1,Yes,79.54
+1272,2,2,2,Nagpur,2,No,50.06
+1008,3,4,19,Pune,0,Yes,63.09
+2919,5,4,1,Thane,1,Yes,181.69
+2086,4,4,1,Thane,1,No,139.2
+2572,5,4,25,Mumbai,0,No,179.84
+1282,3,3,14,Mumbai,0,No,97.51
+453,1,2,5,Pune,1,Yes,39.76
+1073,2,1,3,Nashik,1,No,42.43
+2351,3,3,16,Nagpur,1,No,66.51
+2209,5,4,5,Nashik,1,Yes,101.75
+1880,4,4,24,Mumbai,1,Yes,153.01
+1704,3,3,24,Mumbai,0,Yes,129.25
+2083,3,2,10,Mumbai,1,No,156.76
+2999,5,4,14,Pune,1,No,140.51
+2786,5,4,10,Mumbai,1,No,216.85
+1119,3,3,24,Chhatrapati Sambhajinagar,1,No,52.64
+2899,5,4,9,Thane,0,No,162.71
+1892,3,2,27,Chhatrapati Sambhajinagar,1,No,83.79
+2394,5,4,14,Nashik,1,No,102.78
+839,2,2,19,Nagpur,1,Yes,41.97
+1928,3,2,26,Chhatrapati Sambhajinagar,1,No,80.48
+2498,4,4,27,Nagpur,1,Yes,87.05
+2587,4,4,13,Nagpur,1,Yes,100.39
+1166,2,1,5,Nagpur,2,Yes,46.23
+1158,1,1,27,Mumbai,1,No,64.98
+967,2,2,4,Pune,1,Yes,56.51
+2142,5,4,10,Nashik,0,Yes,97.03
+1205,4,4,11,Chhatrapati Sambhajinagar,1,No,75.34
+2711,5,4,30,Nashik,1,Yes,104.75
+692,1,1,15,Nashik,2,No,25.93
+1513,4,4,18,Mumbai,1,No,123.29
+1529,2,1,17,Nagpur,1,Yes,40.57
+1665,4,4,28,Mumbai,1,No,125.02
+2133,3,3,24,Thane,1,No,109.71
+2504,5,4,30,Pune,1,Yes,110.6
+2648,5,4,19,Pune,0,Yes,129.52
+1515,3,4,7,Mumbai,1,No,125.4
+2385,4,4,13,Chhatrapati Sambhajinagar,1,Yes,121.35
+2450,5,4,19,Nashik,1,No,88.91
+1079,3,3,0,Chhatrapati Sambhajinagar,1,Yes,62.87
+1942,4,3,2,Mumbai,1,Yes,160.83
+769,1,1,28,Pune,1,Yes,24.42
+2203,3,3,17,Mumbai,1,No,156.53
+2606,5,4,1,Thane,1,Yes,164.26
+2426,5,4,30,Pune,1,Yes,120.11
+1351,3,4,30,Nashik,1,Yes,61.76
+2117,3,4,21,Chhatrapati Sambhajinagar,2,Yes,116.78
+2731,2,2,11,Chhatrapati Sambhajinagar,2,No,115.55
+1527,2,2,20,Nashik,1,No,42.1
+2893,5,4,29,Nagpur,1,No,82.57
+1704,3,4,5,Mumbai,0,No,139.38
+674,1,2,7,Nagpur,1,No,23.78
+2736,5,4,14,Pune,1,Yes,137.52
+1247,3,3,27,Mumbai,0,No,77.03
+1131,2,3,19,Pune,1,Yes,63.8
+1208,2,2,15,Mumbai,0,No,75.69
+1659,4,4,2,Chhatrapati Sambhajinagar,2,No,70.98
+1096,3,3,24,Chhatrapati Sambhajinagar,1,Yes,51.37
+2774,5,4,1,Mumbai,0,No,221.91
+2730,5,4,25,Nagpur,0,Yes,98.9
+1280,2,3,20,Mumbai,1,No,87.74
+1163,1,1,2,Mumbai,1,Yes,88.39
+887,1,1,4,Nashik,1,No,32.06
+581,1,1,14,Nashik,1,No,15.0
+643,1,1,5,Thane,1,Yes,37.21
+779,1,1,13,Mumbai,1,Yes,58.97
+2868,5,4,23,Nashik,1,No,97.7
+516,1,1,28,Nashik,1,No,15.0
+809,1,2,21,Nashik,1,No,22.86
+527,1,1,14,Thane,1,No,16.96
+2340,4,4,9,Mumbai,0,No,183.69
+2456,5,4,5,Thane,1,No,149.11
+524,2,2,7,Mumbai,1,Yes,59.85
+2715,4,4,4,Nagpur,0,No,98.37
+1931,5,4,11,Thane,0,Yes,132.82
+1043,2,2,4,Chhatrapati Sambhajinagar,1,Yes,59.39
+2079,3,3,2,Pune,1,Yes,110.7
+1878,3,3,17,Nashik,1,No,59.75
+1586,2,2,20,Mumbai,1,No,108.04
+2425,5,4,5,Thane,1,Yes,155.97
+854,1,1,15,Nashik,1,No,22.62
+1676,3,4,27,Chhatrapati Sambhajinagar,1,Yes,93.79
+1246,1,1,3,Pune,1,No,55.53
+2630,4,4,18,Chhatrapati Sambhajinagar,0,No,109.91
+869,1,1,21,Nashik,1,No,26.49
+1131,3,3,19,Chhatrapati Sambhajinagar,1,No,64.27
+2080,5,4,9,Nashik,0,No,96.32
+2888,5,4,7,Nashik,1,Yes,124.95
+2713,5,4,1,Mumbai,1,No,211.6
+2378,4,3,18,Mumbai,1,Yes,169.05
+2224,4,4,20,Mumbai,2,Yes,168.65
+1919,3,3,16,Nashik,0,No,62.58
+2405,5,4,26,Mumbai,1,Yes,186.41
+1950,3,3,2,Nagpur,1,No,74.13
+1939,5,4,23,Mumbai,2,Yes,161.15
+1499,2,2,14,Pune,1,No,72.71
+2529,5,4,22,Pune,2,Yes,126.72
+1769,3,3,23,Mumbai,1,Yes,125.65
+1374,4,4,13,Chhatrapati Sambhajinagar,2,No,69.95
+1928,2,2,1,Chhatrapati Sambhajinagar,1,No,95.51
+791,1,1,1,Mumbai,2,Yes,67.68
+1651,3,4,12,Nagpur,1,No,61.89
+2550,5,4,29,Thane,1,No,136.06
+1762,3,4,20,Thane,1,Yes,103.65
+2640,5,4,12,Pune,0,No,126.91
+2674,4,4,14,Pune,0,No,115.02
+1702,4,4,3,Thane,1,Yes,120.17
+2222,2,2,10,Chhatrapati Sambhajinagar,1,Yes,87.09
+924,2,2,0,Thane,1,Yes,74.33
+2531,5,4,21,Pune,1,No,117.17
+1989,4,4,24,Chhatrapati Sambhajinagar,2,Yes,90.64
+1349,2,2,15,Nagpur,0,No,42.61
+1386,3,3,25,Nagpur,1,Yes,43.51
+2954,5,4,16,Thane,1,No,160.87
+2385,4,4,15,Mumbai,2,No,182.62
+2803,2,2,20,Chhatrapati Sambhajinagar,1,Yes,138.19
+1844,4,3,14,Nashik,0,No,69.09
+966,1,1,0,Mumbai,0,No,80.3
+2123,5,4,7,Thane,2,Yes,134.64
+579,2,2,25,Nagpur,0,Yes,17.66
+1730,3,3,15,Mumbai,1,Yes,138.46
+2489,5,4,24,Mumbai,1,Yes,192.93
+566,2,3,29,Pune,2,No,23.84
+986,4,4,22,Nagpur,1,No,40.33
+1053,4,3,10,Mumbai,0,Yes,103.87
+2131,2,3,14,Chhatrapati Sambhajinagar,1,No,101.67
+1883,3,3,19,Thane,0,No,99.04
+776,2,2,14,Nashik,2,No,33.3
+2947,5,4,10,Mumbai,1,No,223.63
+2642,5,4,26,Mumbai,1,No,193.59
+2575,4,4,4,Mumbai,1,Yes,204.25
+1210,2,2,13,Mumbai,1,No,94.38
+1808,3,4,3,Pune,1,Yes,106.32
+2026,4,4,26,Chhatrapati Sambhajinagar,1,No,94.51
+1137,2,2,12,Chhatrapati Sambhajinagar,0,No,49.65
+696,4,4,19,Chhatrapati Sambhajinagar,1,No,43.67
+923,3,3,20,Thane,1,No,60.62
+2067,3,2,16,Thane,2,No,91.07
+2315,5,4,0,Thane,1,Yes,162.66
+1764,3,2,7,Nashik,1,No,72.94
+2023,4,4,8,Pune,2,Yes,129.15
+2847,5,4,23,Nagpur,1,Yes,103.37
+1400,3,3,11,Mumbai,2,No,112.68
+1442,2,1,2,Mumbai,1,Yes,112.61
+460,1,1,2,Nagpur,0,No,19.0
+2301,4,3,20,Mumbai,1,No,164.87
+1374,2,3,17,Mumbai,1,Yes,100.51
+685,1,2,9,Mumbai,2,No,53.17
+1095,2,2,26,Mumbai,1,No,67.47
+1138,2,2,13,Mumbai,2,No,79.75
+2174,4,4,23,Mumbai,0,No,154.31
+1991,4,4,1,Nagpur,1,No,89.32
+2566,4,4,4,Mumbai,0,Yes,207.08
+2725,5,4,10,Nagpur,2,No,105.92
+975,3,2,25,Mumbai,1,Yes,85.04
+2512,5,4,3,Pune,1,No,125.07
+1476,4,4,16,Mumbai,1,Yes,132.99
+1914,5,4,16,Nashik,0,Yes,81.7
+2498,4,4,29,Thane,0,No,120.68
+1016,2,2,20,Mumbai,1,Yes,79.03
+2823,5,4,13,Mumbai,0,No,213.57
+1586,4,4,26,Chhatrapati Sambhajinagar,2,Yes,73.02
+2611,4,4,2,Pune,2,No,138.81
+2055,3,3,15,Mumbai,0,Yes,144.87
+1619,3,3,27,Mumbai,0,No,105.9
+2096,4,4,15,Nagpur,2,No,81.08
+504,2,2,19,Mumbai,0,No,32.48
+2284,4,3,26,Thane,1,Yes,128.39
+2630,5,4,24,Nashik,1,Yes,108.39
+2958,5,4,0,Mumbai,2,Yes,230.87
+2486,5,4,22,Thane,1,Yes,138.56
+2586,4,3,17,Mumbai,2,No,182.16
+2021,4,4,7,Nagpur,1,No,83.19
+1772,4,4,22,Chhatrapati Sambhajinagar,0,No,82.95
+1192,1,1,3,Chhatrapati Sambhajinagar,0,Yes,45.51
+576,1,1,17,Pune,1,Yes,30.3
+1452,3,4,29,Nashik,1,No,47.66
+1700,4,4,17,Chhatrapati Sambhajinagar,1,Yes,90.72
+615,2,2,11,Nagpur,1,Yes,37.96
+588,1,1,27,Mumbai,0,Yes,29.66
+2844,5,4,2,Pune,2,Yes,155.21
+2502,4,3,8,Mumbai,1,Yes,190.4
+1702,4,4,29,Nashik,1,No,59.17
+1512,3,2,3,Nashik,1,No,65.82
+1516,3,3,22,Chhatrapati Sambhajinagar,2,Yes,88.67
+2108,4,4,30,Pune,1,Yes,105.93
+1330,1,2,12,Nagpur,0,Yes,45.54
+2643,5,4,3,Mumbai,1,No,205.77
+1024,2,2,15,Nagpur,1,No,28.5
+2304,4,4,8,Pune,1,No,115.34
+786,2,2,23,Pune,2,Yes,31.92
+2751,3,3,15,Chhatrapati Sambhajinagar,1,Yes,127.27
+1326,2,1,21,Pune,0,No,38.69
+512,1,1,5,Thane,0,No,24.18
+823,1,1,5,Thane,1,Yes,52.49
+2583,5,4,6,Pune,2,Yes,142.79
+2315,5,4,12,Pune,1,No,121.12
+1088,2,2,13,Mumbai,1,No,85.08
+2725,5,4,29,Thane,1,No,137.14
+1591,4,4,22,Mumbai,1,Yes,139.61
+1227,1,1,3,Nashik,2,Yes,49.93
+1561,2,3,1,Thane,1,No,95.58
+2747,3,3,4,Chhatrapati Sambhajinagar,1,Yes,114.97
+1674,3,3,22,Nagpur,2,Yes,66.89
+1350,3,3,1,Chhatrapati Sambhajinagar,2,Yes,69.6
+2288,5,4,26,Nagpur,1,No,81.01
+2810,5,4,27,Nashik,0,No,90.52
+1696,4,4,21,Thane,0,Yes,106.31
+518,1,1,9,Mumbai,1,No,36.96
+674,4,4,22,Chhatrapati Sambhajinagar,1,Yes,52.61
+762,2,2,17,Nagpur,0,No,24.48
+795,1,1,1,Thane,1,Yes,48.64
+2104,4,4,8,Thane,2,No,137.24
+1618,3,3,10,Pune,1,No,80.44
+734,1,1,11,Nashik,1,Yes,30.5
+2358,5,4,23,Pune,0,No,101.56
+2572,5,4,6,Nashik,0,No,102.6
+2821,5,4,5,Thane,0,No,154.84
+1369,3,3,6,Nashik,1,Yes,69.01
+938,3,3,10,Chhatrapati Sambhajinagar,1,Yes,50.21
+1213,2,2,0,Mumbai,2,No,97.41
+2481,4,4,22,Chhatrapati Sambhajinagar,1,Yes,92.78
+1404,3,3,1,Pune,1,No,83.51
+1822,3,3,27,Thane,1,No,92.32
+2525,4,3,17,Thane,0,Yes,136.57
+1746,3,2,9,Nagpur,1,No,62.73
+717,1,1,19,Thane,0,No,28.58
+1134,2,1,12,Mumbai,0,No,76.22
+1698,3,4,17,Nagpur,2,No,59.82
+1322,3,4,8,Pune,1,No,76.49
+1111,3,3,14,Mumbai,0,No,85.97
+673,1,1,19,Pune,1,No,15.47
+1797,4,3,19,Nashik,0,Yes,76.4
+2476,5,4,25,Thane,1,Yes,137.86
+2252,5,4,26,Nashik,1,No,77.64
+1981,4,4,11,Thane,1,No,115.83
+1326,3,4,0,Mumbai,1,Yes,131.98
+1359,2,2,29,Nagpur,1,No,35.82
+504,3,4,2,Nagpur,1,No,48.93
+2165,3,3,11,Nagpur,1,Yes,69.68
+2351,5,4,29,Pune,1,Yes,117.82
+2592,5,4,9,Mumbai,1,No,206.64
+2662,3,3,3,Chhatrapati Sambhajinagar,1,Yes,150.49
+2024,4,3,2,Mumbai,0,Yes,172.53
+2403,4,4,8,Chhatrapati Sambhajinagar,1,Yes,99.53
+1173,2,2,23,Nagpur,1,No,31.15
+2242,5,4,10,Nashik,1,Yes,111.1
+2044,2,2,23,Chhatrapati Sambhajinagar,1,No,94.45
+2382,4,4,20,Pune,1,No,115.53
+699,1,1,25,Pune,2,Yes,31.0
+2416,2,2,24,Chhatrapati Sambhajinagar,2,No,117.55
+770,1,1,2,Pune,1,Yes,52.21
+682,3,4,28,Thane,0,No,41.7
+1351,3,3,3,Chhatrapati Sambhajinagar,0,Yes,76.63
+2356,5,4,24,Thane,0,No,134.67
+1386,3,3,27,Chhatrapati Sambhajinagar,2,No,58.45
+1243,3,2,22,Mumbai,0,No,88.13
+730,1,1,9,Nagpur,2,Yes,39.93
+1121,3,2,11,Thane,1,No,66.28
+2966,5,4,7,Pune,1,No,145.2
+2678,2,2,12,Chhatrapati Sambhajinagar,1,Yes,110.77
+2457,5,4,0,Nagpur,1,No,99.94
+2741,5,4,20,Pune,1,Yes,127.55
+1385,3,3,1,Nashik,0,No,65.83
+2799,5,4,25,Nagpur,1,No,100.1
+1964,3,3,2,Chhatrapati Sambhajinagar,2,No,111.29
+1923,4,4,21,Pune,1,Yes,101.31
+1761,2,2,23,Nashik,1,Yes,54.93
+2744,3,3,25,Chhatrapati Sambhajinagar,0,Yes,144.19
+2898,5,4,25,Mumbai,2,No,217.54
+1074,2,2,20,Thane,0,No,52.63
+2505,5,4,6,Thane,0,No,142.33
+631,1,1,20,Mumbai,2,Yes,39.02
+2337,5,4,24,Nashik,1,No,80.06
+2308,5,4,18,Mumbai,1,No,177.04
+2467,5,4,21,Pune,1,Yes,130.04
+2024,1,1,30,Chhatrapati Sambhajinagar,1,Yes,68.0
+2420,4,4,27,Mumbai,1,No,171.07
+1785,2,3,23,Chhatrapati Sambhajinagar,1,Yes,65.27
+2451,4,4,29,Thane,1,Yes,127.74
+532,1,1,12,Nagpur,0,No,15.0
+2054,3,3,10,Nashik,1,Yes,79.13
+1212,3,3,18,Nagpur,2,Yes,54.04
+2439,4,4,9,Nagpur,1,Yes,102.43
+1910,4,4,17,Pune,1,Yes,92.73
+2669,5,4,11,Nagpur,1,No,106.76
+1908,2,2,25,Mumbai,2,No,132.01
+647,1,2,0,Pune,1,Yes,55.34
+1652,2,2,14,Mumbai,0,No,99.81
+597,1,1,1,Mumbai,1,No,52.65
+1247,3,3,8,Chhatrapati Sambhajinagar,1,Yes,60.65
+2222,5,4,13,Thane,1,Yes,141.57
+752,1,2,23,Mumbai,1,No,43.25
+2020,3,4,7,Thane,1,No,114.82
+1103,2,2,26,Nagpur,0,No,17.87
+492,1,1,2,Mumbai,2,Yes,45.98
+1653,4,4,22,Thane,2,Yes,103.2
+2637,5,4,21,Nagpur,1,Yes,101.72
+1465,3,3,0,Pune,1,Yes,93.74
+1113,3,4,25,Nagpur,1,Yes,60.0
+1208,3,3,2,Chhatrapati Sambhajinagar,1,No,69.8
+1218,1,1,24,Mumbai,2,No,72.16
+1378,2,3,16,Nashik,0,Yes,39.7
+2485,5,4,3,Thane,0,No,146.73
+2836,4,4,10,Chhatrapati Sambhajinagar,0,No,121.72
+1050,2,2,15,Mumbai,1,Yes,78.54
+2718,2,2,12,Chhatrapati Sambhajinagar,1,Yes,126.57
+937,1,1,18,Thane,2,No,42.77
+505,1,1,24,Pune,1,Yes,21.44
+960,1,2,8,Nagpur,1,No,31.91
+1610,3,2,9,Mumbai,1,Yes,136.9
+1755,3,3,5,Nagpur,1,No,58.84
+825,2,2,11,Pune,1,Yes,54.86
+1652,3,2,4,Thane,1,No,90.49
+500,1,2,21,Thane,2,No,25.97
+805,1,1,8,Mumbai,0,Yes,53.77
+2418,4,4,20,Pune,1,No,115.22
+2584,5,4,8,Pune,0,Yes,138.61
+885,3,3,22,Chhatrapati Sambhajinagar,1,No,22.2
+2578,5,4,23,Thane,1,Yes,145.3
+992,4,4,19,Chhatrapati Sambhajinagar,0,Yes,53.87
+1478,2,2,3,Pune,1,No,77.24
+1238,2,2,4,Chhatrapati Sambhajinagar,1,Yes,65.44
+1138,2,1,15,Pune,0,Yes,51.74
+2600,4,3,2,Pune,1,No,120.11
+1568,2,3,17,Thane,1,No,65.43
+556,1,1,10,Pune,1,No,23.49
+814,2,2,2,Nashik,0,No,35.77
+1910,4,4,4,Mumbai,0,Yes,158.04
+2973,5,4,2,Nashik,0,No,112.01
+2447,4,4,7,Nashik,2,Yes,93.1
+2393,4,4,24,Nagpur,1,No,75.47
+1865,5,4,19,Pune,1,Yes,100.14
+2651,5,4,13,Pune,0,Yes,132.32
+2767,5,4,4,Mumbai,2,No,221.39
+2932,5,4,27,Mumbai,0,No,201.29
+2211,4,4,13,Nashik,0,Yes,82.87
+1079,3,3,9,Chhatrapati Sambhajinagar,2,Yes,67.71
+1610,3,3,1,Thane,0,Yes,92.01
+835,2,3,29,Nagpur,1,No,25.23
+2595,5,4,24,Thane,1,No,135.66
+1976,4,4,24,Mumbai,2,Yes,150.37
+1782,3,3,2,Pune,1,Yes,95.33
+654,1,2,27,Thane,1,No,24.09
+1478,3,3,12,Thane,0,No,73.61
+878,2,2,30,Nagpur,0,Yes,21.38
+1469,3,3,24,Mumbai,2,No,107.6
+927,2,2,29,Pune,0,No,29.53
+1755,3,3,30,Chhatrapati Sambhajinagar,1,No,77.14
+2367,5,4,25,Pune,1,Yes,115.23
+2544,4,4,27,Thane,1,No,128.41
+2212,3,3,28,Chhatrapati Sambhajinagar,1,No,82.54
+1690,3,3,14,Thane,2,No,91.07
+1027,3,2,6,Nashik,2,No,40.15
+2722,4,4,1,Chhatrapati Sambhajinagar,1,No,130.92
+1726,5,4,25,Pune,0,No,86.8
+2089,3,2,27,Mumbai,1,Yes,141.58
+1520,4,4,2,Chhatrapati Sambhajinagar,1,Yes,85.65
+562,1,1,14,Mumbai,1,No,44.66
+1298,4,4,19,Pune,1,Yes,78.11
+2305,4,4,27,Pune,1,No,95.63
+2184,3,3,14,Chhatrapati Sambhajinagar,2,No,116.62
+1594,3,4,5,Thane,2,Yes,121.15
+2242,4,4,6,Mumbai,1,Yes,188.92
+2712,4,4,19,Mumbai,2,Yes,210.29
+2488,5,4,26,Thane,0,No,135.88
+1712,2,2,15,Pune,0,No,65.83
+975,1,1,22,Pune,1,No,19.1
+2274,4,4,16,Pune,0,Yes,113.71
+575,2,3,21,Mumbai,0,No,42.75
+783,1,1,10,Nagpur,1,No,15.0
+2069,5,4,19,Nashik,1,No,87.6
+1655,3,3,17,Pune,2,No,80.71
+2988,5,4,13,Pune,2,No,144.39
+1296,2,3,20,Thane,2,No,66.94
+1139,2,3,1,Thane,1,No,76.67
+510,2,3,12,Nagpur,2,No,25.27
+2544,4,3,6,Pune,1,No,123.91
+2440,5,4,24,Thane,1,Yes,130.72
+2273,5,4,27,Mumbai,1,Yes,175.88
+2697,3,3,13,Chhatrapati Sambhajinagar,0,No,102.06
+2847,5,4,1,Thane,1,No,174.66
+2440,1,1,7,Chhatrapati Sambhajinagar,1,No,84.33
+1212,2,2,3,Nashik,1,Yes,58.6
+894,3,3,1,Chhatrapati Sambhajinagar,1,Yes,61.14
+710,2,3,29,Nagpur,1,No,21.65
+2592,4,3,23,Mumbai,0,No,166.07
+2510,5,4,0,Nashik,2,Yes,115.19
+2608,5,4,27,Nashik,0,No,83.88
+474,1,1,10,Nagpur,0,No,15.0
+777,1,1,22,Thane,1,Yes,34.36
+2420,3,3,24,Chhatrapati Sambhajinagar,2,Yes,107.34
+596,1,1,16,Thane,0,No,24.12
+1463,2,2,27,Nashik,2,No,39.24
+2053,4,3,23,Thane,1,Yes,114.38
+2674,5,4,4,Thane,1,Yes,165.86
+2615,5,4,28,Pune,1,Yes,126.17
+1077,4,4,17,Chhatrapati Sambhajinagar,1,Yes,63.1
+2623,5,4,6,Nagpur,1,No,108.89
+2642,4,4,0,Nagpur,0,Yes,108.03
+500,1,1,11,Pune,1,No,21.63
+1264,3,2,20,Pune,0,Yes,60.71
+1634,3,3,16,Pune,2,No,74.39
+2793,5,4,27,Thane,0,No,148.7
+2860,5,4,24,Mumbai,1,No,208.75
+1220,4,4,4,Pune,1,No,88.1
+2917,5,4,11,Nashik,1,No,110.77
+497,1,1,19,Pune,1,No,22.46
+1277,3,3,28,Mumbai,0,Yes,96.79
+2693,5,4,22,Nashik,2,No,106.79
+1557,2,2,28,Nagpur,1,No,23.77
+2522,4,4,16,Pune,1,No,115.76
+2075,2,2,23,Nashik,0,No,57.76
+1265,3,3,16,Chhatrapati Sambhajinagar,1,No,45.24
+1496,3,3,15,Nashik,0,Yes,67.37
+678,1,1,28,Pune,1,No,16.81
+1943,4,3,6,Thane,1,Yes,121.92
+542,1,1,5,Nagpur,1,Yes,23.34
+2260,4,4,14,Nagpur,1,No,77.76
+2940,5,4,26,Nagpur,1,Yes,95.82
+1676,2,2,7,Chhatrapati Sambhajinagar,1,Yes,77.87
+1993,2,2,23,Chhatrapati Sambhajinagar,1,Yes,70.57
+1768,3,3,5,Nashik,1,Yes,66.18
+1264,3,3,19,Pune,2,No,71.56
+2529,2,2,17,Chhatrapati Sambhajinagar,2,Yes,131.53
+1474,1,1,9,Chhatrapati Sambhajinagar,0,No,58.03
+2286,4,4,0,Pune,0,No,111.01
+2086,4,3,6,Nashik,1,Yes,86.12
+459,1,2,24,Mumbai,1,No,28.21
+2531,4,4,18,Mumbai,0,No,183.55
+1053,3,3,5,Nashik,0,No,50.02
+2799,5,4,23,Chhatrapati Sambhajinagar,2,No,152.6
+1163,2,2,20,Mumbai,1,Yes,84.87
+1396,3,3,30,Thane,1,No,74.23
+1416,2,2,0,Thane,2,No,89.35
+2205,4,3,14,Thane,1,No,125.29
+735,1,1,3,Nashik,1,No,30.85
+1536,4,3,19,Chhatrapati Sambhajinagar,1,Yes,72.54
+2169,5,4,30,Thane,1,No,112.76
+2096,5,4,18,Nashik,1,Yes,99.27
+1934,3,3,27,Thane,1,Yes,102.0
+705,3,3,26,Nashik,1,No,28.63
+2602,5,4,6,Mumbai,2,No,208.12
+1551,3,2,3,Mumbai,1,No,113.86
+2593,5,4,26,Thane,2,Yes,152.87
+1249,2,3,13,Thane,1,Yes,77.5
+792,2,2,16,Chhatrapati Sambhajinagar,0,Yes,36.24
+867,1,1,20,Nashik,1,No,15.0
+898,1,1,26,Nagpur,1,No,15.0
+2119,4,3,22,Thane,1,Yes,116.84
+643,1,1,6,Thane,0,Yes,51.1
+1758,4,4,23,Nagpur,0,No,62.98
+459,1,1,23,Thane,1,Yes,19.74
+2444,5,4,9,Pune,1,No,114.18
+2118,4,4,3,Pune,1,Yes,121.59
+838,3,2,4,Nagpur,1,No,44.19
+812,1,2,29,Pune,0,No,16.37
+1808,4,4,27,Pune,1,No,83.3
+567,2,2,9,Nagpur,2,Yes,48.18
+685,1,1,4,Nashik,2,No,22.59
+2681,5,4,29,Pune,0,Yes,114.61
+2298,5,4,5,Mumbai,1,No,178.84
+1921,3,4,27,Pune,1,No,84.68
+2843,5,4,24,Thane,1,Yes,153.24
+1119,5,4,21,Chhatrapati Sambhajinagar,1,Yes,58.21
+2370,5,4,13,Mumbai,1,Yes,193.15
+1591,3,3,21,Mumbai,1,Yes,124.16
+1161,2,2,24,Chhatrapati Sambhajinagar,1,Yes,59.75
+1325,2,2,8,Mumbai,1,No,96.87
+1172,2,1,7,Pune,1,No,49.76
+2936,5,4,15,Chhatrapati Sambhajinagar,0,Yes,144.34
+544,1,1,30,Thane,2,No,18.27
+1536,3,3,7,Thane,1,Yes,96.59
+2659,4,4,6,Pune,2,Yes,146.59
+1727,3,3,13,Nagpur,1,Yes,70.74
+1434,3,3,28,Mumbai,1,Yes,117.77
+2031,3,4,30,Mumbai,1,No,134.02
+1332,3,3,4,Thane,1,Yes,98.76
+614,1,1,3,Nagpur,1,No,27.83
+1711,3,3,9,Chhatrapati Sambhajinagar,0,No,80.2
+2240,4,3,26,Mumbai,0,No,155.21
+973,3,3,10,Mumbai,2,No,97.58
+1302,2,1,14,Mumbai,1,Yes,93.38
+2356,4,4,22,Pune,1,Yes,113.31
+2313,5,4,19,Thane,1,Yes,141.11
+2320,4,3,27,Pune,1,No,96.43
+1570,2,2,8,Mumbai,0,Yes,114.99
+1065,1,2,11,Nagpur,0,Yes,45.44
+560,2,2,8,Nagpur,1,Yes,33.95
+2520,4,4,24,Thane,0,No,126.44
+2444,5,4,22,Nagpur,1,Yes,89.89
+2608,5,4,25,Mumbai,1,No,191.68
+698,2,2,27,Thane,1,No,33.1
+2325,5,4,11,Mumbai,0,Yes,187.72
+1792,5,4,5,Pune,1,No,108.63
+477,1,1,17,Nashik,1,Yes,22.98
+1372,3,3,13,Pune,1,Yes,85.31
+1116,1,1,12,Mumbai,1,No,77.9
+925,2,2,24,Mumbai,1,No,69.9
+2265,5,4,27,Chhatrapati Sambhajinagar,2,No,113.16
+1072,3,4,16,Pune,0,Yes,66.53
+1480,2,1,23,Thane,0,No,57.78
+2419,3,3,18,Nashik,2,No,80.75
+2434,5,4,16,Mumbai,0,No,189.56
+2922,5,4,16,Nashik,1,No,104.84
+2999,5,4,29,Pune,0,Yes,130.15
+2338,5,4,6,Pune,1,Yes,141.8
+2278,4,4,7,Nagpur,0,No,90.02
+2638,4,4,2,Mumbai,1,No,201.79
+2824,4,4,7,Chhatrapati Sambhajinagar,0,Yes,157.43
+2151,5,4,24,Mumbai,1,No,154.83
+1661,1,2,6,Chhatrapati Sambhajinagar,0,Yes,63.42
+2756,5,4,16,Nagpur,1,Yes,108.65
+1388,2,3,19,Nagpur,1,No,54.23
+2975,4,4,23,Chhatrapati Sambhajinagar,1,Yes,160.0
+2782,5,4,22,Nashik,1,No,105.95
+1641,3,4,9,Nashik,0,No,64.28
+709,4,4,2,Chhatrapati Sambhajinagar,1,No,44.97
+1123,3,3,18,Pune,1,Yes,60.83
+1284,3,3,24,Chhatrapati Sambhajinagar,1,Yes,56.24
+2118,5,4,28,Pune,1,No,102.62
+1802,5,4,13,Chhatrapati Sambhajinagar,1,No,85.59
+2095,4,4,14,Nagpur,1,Yes,90.02
+1762,4,3,4,Thane,2,No,100.41
+1368,2,2,18,Pune,0,No,53.24
+834,2,1,25,Nagpur,1,No,20.36
+2764,3,3,9,Chhatrapati Sambhajinagar,1,Yes,133.13
+2384,4,3,21,Nagpur,2,No,82.49
+651,1,2,11,Pune,1,No,25.86
+2471,4,3,18,Nagpur,0,Yes,81.24
+1973,4,4,13,Thane,1,No,118.91
+2115,3,3,8,Chhatrapati Sambhajinagar,1,Yes,100.62
+952,3,3,10,Nashik,0,Yes,56.11
+2350,4,3,12,Thane,1,No,123.56
+512,1,1,10,Nashik,2,Yes,21.32
